@@ -1,3 +1,10 @@
+## DELIVERABLES:
+
+- **Feature CSV files for the required baseline and Trojan-inserted designs**: `data/features/*`
+- **Source code for the feature extraction tool**: `extract/`
+- **Source code/scripts for the unsupervised detection method**: `detector`
+- **Original and adversarially modified Trojan netlist(s)**: `data/evading/*` -> modified, `data/verilog/trojan` - Before/after adversarial feature and detection results**: it is in report, or run modified and non-modified trojans through
+
 ## Setup
 
 For python stuff:
